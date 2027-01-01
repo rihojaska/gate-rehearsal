@@ -1,1 +1,2 @@
 first line
+a line pushed after arming
