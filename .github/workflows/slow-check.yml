@@ -1,0 +1,11 @@
+name: slow-check
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  slow-check:
+    name: slow-check
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 180

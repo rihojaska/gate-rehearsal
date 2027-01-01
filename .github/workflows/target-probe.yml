@@ -1,0 +1,10 @@
+name: target-probe
+on:
+  pull_request_target:
+permissions: {}
+jobs:
+  target-probe:
+    name: target-probe
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "pull_request_target ran"
